@@ -71,7 +71,7 @@ If you reference this repository in academic work or a technical appendix, pleas
   author  = {Magdy, Mostafa and Co-Authors},
   title   = {Invigilator: Dual-Mode GPU-Free Automated Exam Proctoring Suite (Online and Offline Invigilator)},
   year    = {2026},
-  url     = {[https://github.com/](https://github.com/)<your-username>/invigilator}
+  url     = {[https://github.com/mostafamagdy31206-cmyk/invigilator](https://github.com/mostafamagdy31206-cmyk/invigilator)}
 }
 ```
 
