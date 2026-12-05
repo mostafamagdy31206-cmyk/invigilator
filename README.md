@@ -62,15 +62,33 @@ invigilator/
 
 ---
 
+## Team & Supervision
+
+**Project Team**
+* Mostafa Magdy
+* Omar Khaled
+* Sama Walid
+* Omar Ahmed
+* NourAllah Mohamed
+* Reem Tarek
+* Khaled Abdelmohsen
+* Sohila Yasser
+* Ahmed Mohamed
+
+**Supervisor:** Dr. Samah El-Shafie
+
+---
+
 ## Citation
 
 If you reference this repository in academic work or a technical appendix, please cite:
 
 ```bibtex
 @software{invigilator_suite_2026,
-  author  = {Magdy, Mostafa and Co-Authors},
+  author  = {Ahmed, Omar and Khaled, Omar and Walid, Sama and Magdy, Mostafa and Mohamed, NourAllah and Tarek, Reem and Abdelmohsen, Khaled and Yasser, Sohila and Mohamed, Ahmed},
   title   = {Invigilator: Dual-Mode GPU-Free Automated Exam Proctoring Suite (Online and Offline Invigilator)},
   year    = {2026},
+  note    = {Supervised by Dr. Samah El-Shafie},
   url     = {[https://github.com/mostafamagdy31206-cmyk/invigilator](https://github.com/mostafamagdy31206-cmyk/invigilator)}
 }
 ```
