@@ -1,0 +1,9 @@
+opencv-python
+numpy
+torch
+pillow
+matplotlib
+mediapipe
+ultralytics
+openvino
+git+https://github.com/openai/CLIP.git
