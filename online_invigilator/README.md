@@ -40,7 +40,7 @@ To achieve real-time CPU performance (~25.9 FPS), the pipeline interleaves heavy
 ## Installation
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/invigilator.git
+git clone [https://github.com/mostafamagdy31206-cmyk/invigilator.git](https://github.com/mostafamagdy31206-cmyk/invigilator.git)
 cd invigilator/online_invigilator
 
 python -m venv .venv
