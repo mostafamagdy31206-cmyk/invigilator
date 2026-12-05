@@ -11,7 +11,7 @@ Built upon the *GPU-Free Exam Invigilation System* methodology (extending Haider
 **Prerequisites:** Python 3.10–3.12 (Windows or Ubuntu 20.04+). Pre-trained `yolov8n-pose.pt` weights download automatically on first run.
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/invigilator.git
+git clone [https://github.com/mostafamagdy31206-cmyk/invigilator.git](https://github.com/mostafamagdy31206-cmyk/invigilator.git)
 cd invigilator/offline_invigilator
 
 python -m venv .venv
@@ -68,8 +68,8 @@ Camera Frame ──► YOLOv8n-Pose + ByteTrack (Boxes + 7 Keypoints + Persisten
              ──► Uninterrupted Dwell Timer ──► CSV + Excel Log + Annotated Snapshots
 ```
 
-* **Scale- & Roll-Invariant Angles:** Computes interior triangle angles via $\theta = \operatorname{atan2}(|\mathbf{u} \times \mathbf{w}|, \mathbf{u} \cdot \mathbf{w})$ rather than pixel distances, remaining invariant to camera distance and head roll.
-* **Signed Yaw Projection:** Resolves left vs. right turns via the normalized dot product $(\mathbf{n} - \mathbf{m}) \cdot (\mathbf{e}_R - \mathbf{e}_L) / \|\mathbf{e}_R - \mathbf{e}_L\|^2$, cross-checked against angle asymmetry $\Delta\theta = \theta_a - \theta_b$.
+* **Scale- & Roll-Invariant Angles:** Computes interior triangle angles via $\theta = \operatorname{atan2}(\vert{}\mathbf{u} \times \mathbf{w}\vert{}, \mathbf{u} \cdot \mathbf{w})$ rather than pixel distances, remaining invariant to camera distance and head roll.
+* **Signed Yaw Projection:** Resolves left vs. right turns via the normalized dot product $(\mathbf{n} - \mathbf{m}) \cdot (\mathbf{e}_R - \mathbf{e}_L) / \Vert{}\mathbf{e}_R - \mathbf{e}_L\Vert{}^2$, cross-checked against angle asymmetry $\Delta\theta = \theta_a - \theta_b$.
 * **Position-Aware Dynamic Threshold:** Adjusts each student's threshold by floor distance $d_i$ and row alignment angle $\psi_i$ via Hartley-normalized DLT homography:
   $$\Theta_i = \Theta_0 + \alpha\,d_i + \beta\,\psi_i$$
   (defaults to $\alpha = \beta = 0$ when uncalibrated).
